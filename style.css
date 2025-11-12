@@ -121,27 +121,6 @@ footer {
   color: #aaa;
 }
 
-.sparkle {
-  position: absolute;
-  width: 8px;
-  height: 8px;
-  background: radial-gradient(circle, #ff9cff, transparent);
-  border-radius: 50%;
-  pointer-events: none;
-  animation: sparkle-fade 1s linear forwards;
-}
-
-@keyframes sparkle-fade {
-  from {
-    transform: scale(1);
-    opacity: 1;
-  }
-  to {
-    transform: scale(3);
-    opacity: 0;
-  }
-}
-
 .auras {
   position: fixed;
   top: 0;
@@ -174,4 +153,62 @@ footer {
 
 body {
   cursor: url('https://cur.cursors-4u.net/cursors/cur-11/cur1024.cur'), auto;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.profile-photo {
+  
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 20px #b372ff;
+  transition: transform 0.4s ease;
+}
+
+.profile-photo:hover {
+  transform: scale(1.05);
+}
+
+.about-text {
+  max-width: 600px;
+}
+
+.social-links {
+  margin-top: 1.5rem;
+}
+
+.social-links a {
+  margin-right: 1rem;
+  text-decoration: none;
+  color: #b372ff;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #ff80df;
+}
+
+.cv-button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  background: linear-gradient(90deg, #b372ff, #ff80df);
+  color: white;
+  font-weight: bold;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cv-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff80df;
 }
